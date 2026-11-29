@@ -20,6 +20,18 @@
     zsh.enable = true;
     terminator.enable = true;
     vim.enable = true;
+    codium.enable = true;
+  };
+
+  # Override binds
+  my.programs.niri.extraBinds = {
+    "Mod+A" = {
+      _props = {
+        repeat = false;
+        hotkey-overlay-title = "Overview";
+      };
+      toggle-overview = { };
+    };
   };
 
   # Taille du curseur (méthode qui fonctionne)
@@ -44,6 +56,7 @@
     mpvpaper
     mpv
     socat
+    unzip
   ];
 
 }
